@@ -21,7 +21,7 @@ Publications
 Working papers (ordered by time finished)
 ======
 * Yiming Liu, Mengzhenyu Zhang, “A Knapsack Structure in Dynamic Information Design”, **submitted**, 2026. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6156088)
-* Izak Duenyas, Ozge Sahin, Mengzhenyu Zhang, “Advance selling under dynamic uncertainty and time-dependent penalty”, **reject and resubmit** at *Manufacturing and Service Operations Management*, 2025. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5735983)
+* Izak Duenyas, Ozge Sahin, Mengzhenyu Zhang, “Refundable Contracts: Design, Screening, and Learning”, **reject and resubmit** at *Manufacturing and Service Operations Management*, 2025. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5735983)
 * Mengzhenyu Zhang, Fan Zhou, “How much is enough? Strategic information provision under consumer ambiguity”, **Major revision** at *Marketing Science*, 2025. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5378554)
 * Zi Ling, Christopher Ryan, Mengzhenyu Zhang, “On the interplay between pricing and information policies in monopoly selling”, **working paper**, 2024. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5047585)
 * Mengzhenyu Zhang, Christopher Ryan, Wei Sun, Shivaram Subramanian, Markus Ettl, “Attribute-based pricing: A nested logit approach”, **Major revision** at *Informs Journal on Computing*, 2022. [link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4258247)
